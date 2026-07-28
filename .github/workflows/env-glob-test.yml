@@ -1,0 +1,9 @@
+name: env-glob-test
+on:
+  workflow_dispatch:
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: prod-glob-test
+    steps:
+      - run: echo "deployed from ${{ github.ref }}"
